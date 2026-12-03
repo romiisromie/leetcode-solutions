@@ -1168,6 +1168,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/romiisromie/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0913-cat-and-mouse](https://github.com/romiisromie/leetcode-solutions/tree/master/0913-cat-and-mouse) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/romiisromie/leetcode-solutions/tree/master/1129-shortest-path-with-alternating-colors) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/romiisromie/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1311-get-watched-videos-by-your-friends](https://github.com/romiisromie/leetcode-solutions/tree/master/1311-get-watched-videos-by-your-friends) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/romiisromie/leetcode-solutions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/romiisromie/leetcode-solutions/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
@@ -1361,6 +1362,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/romiisromie/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/romiisromie/leetcode-solutions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/romiisromie/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/romiisromie/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/romiisromie/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/romiisromie/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/romiisromie/leetcode-solutions/tree/master/1339-maximum-product-of-splitted-binary-tree) |
@@ -1390,6 +1392,7 @@
 | [1096-brace-expansion-ii](https://github.com/romiisromie/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1129-shortest-path-with-alternating-colors](https://github.com/romiisromie/leetcode-solutions/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1202-smallest-string-with-swaps](https://github.com/romiisromie/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/romiisromie/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/romiisromie/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/romiisromie/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1311-get-watched-videos-by-your-friends](https://github.com/romiisromie/leetcode-solutions/tree/master/1311-get-watched-videos-by-your-friends) |
@@ -1432,6 +1435,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/romiisromie/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0913-cat-and-mouse](https://github.com/romiisromie/leetcode-solutions/tree/master/0913-cat-and-mouse) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/romiisromie/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/romiisromie/leetcode-solutions/tree/master/3620-network-recovery-pathways) |
 ## Bucket Sort
 |  |
@@ -1626,6 +1630,7 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/romiisromie/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/romiisromie/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/romiisromie/leetcode-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Dijkstra's Algorithm
 |  |
