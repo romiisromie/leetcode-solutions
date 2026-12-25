@@ -907,6 +907,7 @@
 | [0486-predict-the-winner](https://github.com/romiisromie/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/romiisromie/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/romiisromie/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/romiisromie/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/romiisromie/leetcode-solutions/tree/master/0728-self-dividing-numbers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/romiisromie/leetcode-solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0812-largest-triangle-area](https://github.com/romiisromie/leetcode-solutions/tree/master/0812-largest-triangle-area) |
@@ -1095,6 +1096,7 @@
 | [0371-sum-of-two-integers](https://github.com/romiisromie/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0401-binary-watch](https://github.com/romiisromie/leetcode-solutions/tree/master/0401-binary-watch) |
 | [0645-set-mismatch](https://github.com/romiisromie/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/romiisromie/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/romiisromie/leetcode-solutions/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/romiisromie/leetcode-solutions/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/romiisromie/leetcode-solutions/tree/master/0868-binary-gap) |
@@ -1417,6 +1419,7 @@
 | [0200-number-of-islands](https://github.com/romiisromie/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/romiisromie/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0463-island-perimeter](https://github.com/romiisromie/leetcode-solutions/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/romiisromie/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/romiisromie/leetcode-solutions/tree/master/0687-longest-univalue-path) |
 | [0743-network-delay-time](https://github.com/romiisromie/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/romiisromie/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
@@ -1447,6 +1450,7 @@
 | [0207-course-schedule](https://github.com/romiisromie/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0301-remove-invalid-parentheses](https://github.com/romiisromie/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0463-island-perimeter](https://github.com/romiisromie/leetcode-solutions/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/romiisromie/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/romiisromie/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0797-all-paths-from-source-to-target](https://github.com/romiisromie/leetcode-solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [0815-bus-routes](https://github.com/romiisromie/leetcode-solutions/tree/master/0815-bus-routes) |
